@@ -1,0 +1,10 @@
+{
+  "name": "Remix وَرَتِّل | رحلة الحفظ والفهم",
+  "description": "تطبيق عربي لحفظ القرآن الكريم وفهم معانيه بخطوات منهجية تشمل القراءة والفهم والاستظهار الكتابي والصوتي والمراجعة الذكية والتقارير.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
